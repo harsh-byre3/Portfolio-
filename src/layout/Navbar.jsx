@@ -7,9 +7,10 @@ import { useState, useEffect } from "react";
 const navlinks = [
    {href:"#", label:"Home"}, 
 {href:"#about", label:"About"},
+{href:"#experience", label:"Experience"},
 {href:"#projects", label:"Projects"},
 {href:"#certifications", label:"Certifications"},
-{/*href:"#contact", label:"Contact"*/},
+{href:"#contact", label:"Contact"},
 
 ]
 
@@ -68,8 +69,11 @@ export const Navbar = () => {
                className="text-lg text-muted-foreground hover:text-foreground py-3">{link.label}</a>
             ))}
             
-              <Button  onClick={() => setIsMobileMenuOpen(false)}>
-               Contact Me</Button>
+              <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
+                <Button className="w-full">
+                  Contact Me
+                </Button>
+              </a>
               </div>
 
       </div>

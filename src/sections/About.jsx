@@ -3,27 +3,27 @@ import { Code2, Lightbulb, Rocket, User } from "lucide-react";
 const highlight =[
    {
       icon: Code2,
-      title:"Clean Code",
+      title:"Backend & REST APIs",
       description:
-      "Writing maintainable, scable code that stands the test of time.",
+      "Building scalable backend services with Java, Spring Boot, Hibernate, JDBC, and Spring Security.",
    },
     {
       icon: Rocket,
-      title:"Performance",
+      title:"Frontend Development",
       description:
-      "Optimizing for speed and delivering lightning-fast user experience.",
+      "Creating responsive interfaces using React.js, HTML5, CSS3, JavaScript, and Bootstrap.",
    },
     {
       icon: User,
-      title:"Collaboration",
+      title:"Database & Security",
       description:
-      "Working closely with teams to bring ideas to life",
+      "Designing MySQL schemas, optimizing SQL queries, and implementing CRUD, JWT auth, and RBAC.",
    },
     {
       icon: Lightbulb,
-      title:"Innovation",
+      title:"Generative AI & Tools",
       description:
-      "Staying ahead with the latest technologies and best practices.",
+      "Integrating LLMs and OpenAI APIs with prompt engineering, Git, Postman, and Maven.",
    },
 ];
 
@@ -43,32 +43,18 @@ export const About = () => <section id="about" className="py-32 relative overflo
             </h2>
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
                <p>
-                  I'm a passionate aspiring software developer at the beginning
-                   of my journey in building digital products that 
-                   create meaningful impact. My curiosity about 
-                   how websites and applications work inspired me 
-                   to explore modern web technologies and continuously
-                    improve my skills.
+                  I'm Harshal Honade, a Computer Engineering graduate from B.D. College of Engineering, Sewagram, Wardha (2022–2026, CGPA: 6.78/10) with hands-on experience developing full-stack web applications using Java, Spring Boot, React.js, and MySQL.
                </p>
                <p>
-                  I specialize in React and javaScript, developing responsive landing pages and 
-                  dynamic web applications as part of my learning and projects.
-                   I focus on writing clean, maintainable code while paying
-                    attention to design and user experience.
+                  As a Web Developer at Cod Wizard (December 2025 – June 2026), I built frontend interfaces with React.js, HTML, CSS, and JavaScript, developed Java and Spring Boot REST APIs, and integrated MySQL databases with CRUD operations, validation, authentication, and role-based access control.
                </p>
                <p>
-                  When I'm not coding, you'll find me learning new technologies,
-                   working on personal projects, contributing to beginner-friendly open-source tasks, 
-                  or enhancing my skills to grow as
-                   a developer in the tech community.
-
+                  I have a strong foundation in OOP, Collections, Exception Handling, DBMS, SQL query optimization, JWT authentication, and Generative AI fundamentals (Prompt Engineering, LLM & OpenAI API integration). Fluent in English, Hindi, and Marathi.
                </p>
             </div>
             <div className="glass rounded-2xl p-6 glow-border animate-fade-in animation-delay-300">
                <p className="text-lg font-medium italic text-foreground">
-                  "My mission is to continuously learn and apply modern technologies to build impactful,
-                   user-friendly digital solutions while growing into a 
-                   skilled and responsible software developer."
+                  "Seeking an opportunity as a Java Full Stack Developer to contribute to real-world software projects, build reliable full-stack solutions, and grow technical expertise."
                </p>
             </div>
          </div>

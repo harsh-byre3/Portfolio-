@@ -1,20 +1,28 @@
 import { ArrowUpRight } from "lucide-react";
 
-export const certifications = [
+const certifications = [
   {
-    title: "Full Stack Java Development",
+    title: "Full Stack Java Development — SEED Infotech, Nagpur",
     description:
-      "Completed a Full Stack Java Development certification covering Core Java, JDBC, Spring, Hibernate, and MySQL with hands-on project experience.",
-    image: "/certificates/certificate1.jpg",
-    tags: ["Java", "Spring", "Hibernate", "MySQL"],
+      "July 2025 – May 2026. Completed Full Stack Java Development training covering Core Java, Spring Boot, Hibernate, JDBC, REST APIs, Spring Security, and MySQL.",
+    image: "/Portfolio-/projects/certificate1.jpg",
+    tags: ["Java", "Spring Boot", "Hibernate", "JDBC", "MySQL"],
     link: "#",
   },
   {
-    title: "Frontend Development with React",
+    title: "HackerRank Software Engineer Certification",
     description:
-      "Learned modern frontend development using React.js, Tailwind CSS, and API integration by building responsive web applications.",
-    image: "/projects/react.jpeg",
-    tags: ["React", "Tailwind CSS", "JavaScript"],
+      "Earned on 07 Jun, 2026 • Certificate ID: 31259073A967. Passed the HackerRank Software Engineer role certification test demonstrating problem-solving skills, core programming concepts, SQL, and REST API fundamentals.",
+    image: "/Portfolio-/projects/hackerrank-software-engineer.png",
+    tags: ["Software Engineering", "SQL", "REST APIs"],
+    link: "/Portfolio-/projects/hackerrank-software-engineer.pdf",
+  },
+  {
+    title: "HackerRank Frontend React Developer Certification",
+    description:
+      "Earned the HackerRank Frontend React Developer Certification covering React.js components, state management, JavaScript, and modern UI development.",
+    image: "/Portfolio-/projects/react.jpeg",
+    tags: ["React.js", "JavaScript", "Frontend"],
     link: "#",
   },
 ];

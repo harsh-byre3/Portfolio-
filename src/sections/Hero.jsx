@@ -1,26 +1,38 @@
 // @ts-nocheck
 import { Button } from "../components/Button";
-import { ArrowRight, ChevronDown, Github, icons, Linkedin, Twitter, Download } from "lucide-react";
+import { ArrowRight, ChevronDown, Github, Linkedin, Twitter, Download } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
-const skills =[
-  "React",
-  "Javascript",
-  "Html",
-  "Css",
-  "BootStrap",
+const skills = [
   "Java",
-  "MongoDB",
+  "C",
+  "Spring Boot",
+  "Hibernate",
+  "JDBC",
+  "REST APIs",
+  "Spring Security",
+  "React.js",
+  "HTML5",
+  "CSS3",
+  "Bootstrap",
   "MySQL",
+  "SQL",
   "Git",
   "GitHub",
-  "JQuery",
-  "Spring",
-  "Tailwind CSS",
-  "Oracle",
-]
+  "Postman",
+  "Maven",
+  "JWT Authentication",
+  "OpenAI API",
+];
 
 
+
+const floatingDots = Array.from({ length: 30 }, () => ({
+  left: `${Math.random() * 100}%`,
+  top: `${Math.random() * 100}%`,
+  duration: `${15 + Math.random() * 20}s`,
+  delay: `${Math.random() * 5}s`,
+}));
 
 export const Hero = () => {
   return (
@@ -28,26 +40,22 @@ export const Hero = () => {
       
       {/* BG */}
       <div className="absolute inset-0">
-        <img
-          src="/hero-bg.jpg"
-          alt="Hero image"
-          className="w-full h-full object-cover opacity-40"
-        />
+        
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/80 to-background" />
       </div>
 
       {/* Green Dots */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        {[...Array(30)].map((_, i) => (
+        {floatingDots.map((dot, i) => (
           <div
             key={i}
             className="absolute w-1.5 h-1.5 rounded-full opacity-60"
             style={{
               backgroundColor: "#20B2A6",
-              left: `${Math.random() * 100}%`,
-              top: `${Math.random() * 100}%`,
-              animation: `slow-drift ${15 + Math.random() * 20}s ease-in-out infinite`,
-              animationDelay: `${Math.random() * 5}s`,
+              left: dot.left,
+              top: dot.top,
+              animation: `slow-drift ${dot.duration} ease-in-out infinite`,
+              animationDelay: dot.delay,
             }}
           />
         ))}
@@ -64,7 +72,7 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer • Frontend Specialist
+                Java Full Stack Developer
               </span>
             </div>
 
@@ -81,10 +89,10 @@ export const Hero = () => {
               </h1>
 
               <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I’m Harshal Honade, a Software Engineer specialized in
-                Frontend Development with strong expertise in React.js. I create
-                modern, high-performance web applications focused on usability,
-                clean UI, and user friendly.
+                Hi, I’m Harshal Honade, a Computer Engineering graduate and Java
+                Full Stack Developer with hands-on experience building
+                full-stack web applications using Java, Spring Boot, React.js,
+                and MySQL.
               </p>
             </div>
 
@@ -98,10 +106,15 @@ export const Hero = () => {
     </Button>
   </a>
 
-  <AnimatedBorderButton>
-    <Download className="w-5 h-5" />
-    Download CV
-  </AnimatedBorderButton>
+  <a
+    href="/Portfolio-/Harshal_Honade_Resume.pdf"
+    download="Harshal_Honade_Resume.pdf"
+  >
+    <AnimatedBorderButton>
+      <Download className="w-5 h-5" />
+      Download CV
+    </AnimatedBorderButton>
+  </a>
 
 </div>
             {/* Social Links */}
@@ -128,7 +141,7 @@ export const Hero = () => {
               to-primary/10 blur-2xl animate-pulse"
               />
                <div className="relative glass rounded-3xl p-2 glow-border">
-               <img src="/profile-photo1.png" alt="Harshal Honade" className="w-full aspect-[4/5] object-cover rounded-2xl" 
+               <img src="/Portfolio-/profile-photo1.png" alt="Harshal Honade" className="w-full aspect-[4/5] object-cover rounded-2xl" 
                />
                {/*Floating badge*/}
                <div className="absolute -bottom-4 -right-4 glass rounded-xl px-4 py-3 animate-float">

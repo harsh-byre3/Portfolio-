@@ -6,43 +6,41 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const projects = [
    {
-      title: "CryptoPlace",
+      title: "Real Estate CRM",
       description:
-      "A cryptocurrency price tracker built with React, Tailwind CSS, and CoinGecko API. It provides real-time price updates, historical data, and a user-friendly interface for tracking the crypto market.",
-      image:"/projects/project1.jpg",
-      tags:["React js", "Tailwind CSS", "API"],
+      "Developed frontend and backend functionality for lead management, implementing CRUD operations, Excel-based lead uploads, frontend-backend data integration, authentication, and role-based access control.",
+      image:"/Portfolio-/projects/project2.jpg",
+      tags:["Java", "Spring Boot", "React.js", "MySQL"],
       link:"#",
       github:"#"
    },
    {
-      title:"Edusity",
-      description:"A Edusity is a Universtity website which give and information about university and collage built with React, Tailwind CSS, and  API.",
-       image:"/projects/project 2.jpg",
-      tags:["React js", "Tailwind CSS", "API"],
+      title: "CryptoPlace",
+      description:
+      "Developed a cryptocurrency information application using React.js and an external cryptocurrency API, integrating dynamic API data with reusable UI components and responsive layouts.",
+      image:"/Portfolio-/projects/project1.jpg",
+      tags:["React.js", "API", "Responsive UI"],
       link:"#",
       github:"#"
    },
   {
   title: "Myers-Briggs Personality Predictor",
   description:
-    "It is a personality predictor web application built using Python and other frontend frameworks. It predicts a person's personality based on the answers given by the user.",
-  image: "/projects/project3.jpg",
-  tags: ["HTML5", "CSS3", "JavaScript", "Python", "API"],
+    "Contributed to the frontend and backend of a personality prediction application, building interactive forms and integrating with a machine-learning-based prediction system.",
+  image: "/Portfolio-/projects/project3.jpg",
+  tags: ["Frontend", "Backend", "Machine Learning", "API"],
   link: "#",
   github: "#"
 },
    {
-  title: " Modern Portfolio Website",
+  title: "Modern Portfolio Website",
   description:
     "A personal portfolio website built with React.js and Tailwind CSS to showcase my projects, skills, and experience. It features a responsive design, smooth animations, and a clean modern UI.",
-  image: "/projects/project4.jpg",
-  tags: ["React js", "Tailwind CSS", "Responsive Design"],
+  image: "/Portfolio-/projects/project4.jpg",
+  tags: ["React.js", "Tailwind CSS", "Responsive Design"],
   link: "#",
   github: "#"
 },
-
-
-
 ]
 
 

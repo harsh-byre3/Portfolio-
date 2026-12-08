@@ -7,26 +7,26 @@ import {
   CheckCircle,
   AlertCircle,
 } from "lucide-react";
-import { Button } from "@/components/Button";
+import { Button } from "../components/Button";
 import { useState } from "react";
 
 const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "hhonade@gmail.com",
-    href: "mailto:hhonade@gmail.com",
+    value: "harshalhonade@gmail.com",
+    href: "mailto:harshalhonade@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 8010028645",
+    value: "+91-8010028645",
     href: "tel:+918010028645",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "India",
+    value: "Wardha, Maharashtra - 442001",
     href: "#",
   },
 ];
@@ -63,7 +63,7 @@ export const Contact = () => {
       if (data.success) {
         setSubmitStatus({
           type: "success",
-          message:"Message sent successfully! I'll get back to you soon.",
+          message: "Message sent successfully! I'll get back to you soon.",
         });
         event.target.reset();
       } else {
@@ -72,7 +72,7 @@ export const Contact = () => {
           message: data.message,
         });
       }
-    } catch (error) {
+    } catch {
       setSubmitStatus({
         type: "error",
         message: "Something went wrong. Please try again.",
@@ -91,7 +91,7 @@ export const Contact = () => {
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Let's build something great
           </h2>
-         <p className="text-muted-foreground animate-fade-in animation-delay-200"> Have a project in mind? I'd love to hear about it. Send me a message and let's discuss how we can work together. </p>
+          <p className="text-muted-foreground animate-fade-in animation-delay-200"> Have a project in mind? I'd love to hear about it. Send me a message and let's discuss how we can work together. </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
@@ -204,7 +204,7 @@ export const Contact = () => {
               </div>
 
               <p className="text-sm text-muted-foreground">
-               I'm currently open to new opportunities and exciting projects. Whether you need a full-time engineer or a freelance consultant,
+                I'm currently open to Java Full Stack Developer opportunities and exciting full-stack web development projects.
               </p>
             </div>
           </div>
